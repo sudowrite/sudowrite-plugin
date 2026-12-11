@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "sudowrite": {
+      "type": "streamable-http",
+      "url": "https://mcp.sudowrite.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.sudowrite.com/authorize",
+            "tokenUrl": "https://mcp.sudowrite.com/token",
+            "registrationUrl": "https://mcp.sudowrite.com/register",
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
+    }
+  }
+}

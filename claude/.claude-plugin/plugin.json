@@ -1,0 +1,22 @@
+{
+  "name": "sudowrite",
+  "displayName": "Sudowrite",
+  "version": "0.1.0",
+  "description": "Brainstorm a novel or story with Sudowrite and keep it: the premise, characters, world, plot and names you settle on are saved to your Sudowrite account, and Sudowrite can build a chapter outline from them.",
+  "author": {
+    "name": "Sudowrite",
+    "url": "https://www.sudowrite.com"
+  },
+  "homepage": "https://www.sudowrite.com",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "fiction",
+    "brainstorming",
+    "outline",
+    "novel"
+  ],
+  "privacyPolicyUrl": "https://www.sudowrite.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.sudowrite.com/terms-and-conditions"
+}
