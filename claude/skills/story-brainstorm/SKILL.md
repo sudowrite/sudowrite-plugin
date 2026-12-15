@@ -1,6 +1,6 @@
 ---
 name: story-brainstorm
-description: Brainstorm a novel, short story or screenplay with the writer and keep it in Sudowrite, from a first idea to a chapter outline. Use when a writer wants to develop a story idea; asks for plot, premise, title or character-name ideas (a plot, premise, title or name generator); wants help with their protagonist, what stands in the way, the stakes or the ending; wants to write a book but has no idea yet; asks to outline their novel; or picks up a story saved in Sudowrite. Not for writing or editing prose, scenes or a manuscript.
+description: Develop a story idea and save each decision in Sudowrite. Use when a writer wants to develop an idea for a novel, short story or screenplay; has no idea yet and wants starting points; is stuck on a story or has writer's block; or asks for premise, plot, character, twist or ending ideas, title ideas or a title generator. Build or change a chapter outline in Sudowrite. Use when a writer asks to outline their novel, wants a chapter-by-chapter plan or a looser outline by act, or asks to add, rename, move or cut acts and chapters. Suggest character names from name records. Use when a writer asks for a character's name, a name generator, or names that fit a country and birth year. The records cover the United States, England and Wales, France and Regency England. Open a story saved in Sudowrite and show where it stands. Use when a writer names a saved story, asks what they've decided or what's still open, or comes back to a story from an earlier chat. Not for writing or editing prose, scenes or a manuscript.
 ---
 
 # Brainstorm a story with Sudowrite
@@ -96,7 +96,7 @@ Call `save_decisions` as soon as the writer settles something, in one call for e
 - When the writer settles the point of view and tense, save them with `update_story_plan` (`pov`, `tense`, `povCharacters`) as well as the decision.
 - **Add to what's there.** Pass a detail's current text with the new part. To change something the writer wrote, ask first, then pass `replace: true`.
 - **Notice what's thin.** `progress.couldFillIn` lists characters and places with no details, settings with no world entry, an empty style, and a premise older than later decisions.
-- **Offer one at a time, when it fits.** Tie it to what you're talking about: "We know a lot about Claude now. Want me to add her want and her fear to her character?" Good moments: once the core comes together, before an outline, and after one. For a premise older than later decisions, offer an updated version in two to four sentences and save it once the writer agrees. If the writer passes, move on. `fillInNext` in a result marks the moment to offer one.
+- **Offer one at a time, when it fits.** Tie it to what you're talking about: "We know a lot about Ada now. Want me to add her want and her fear to her character?" Good moments: once the core comes together, before an outline, and after one. For a premise older than later decisions, offer an updated version in two to four sentences and save it once the writer agrees. If the writer passes, move on. `fillInNext` in a result marks the moment to offer one.
 - For a setting with no world entry, save its decision again with a `name` from the writer's words ("the Bay Area") to add the entry.
 
 ## Names
